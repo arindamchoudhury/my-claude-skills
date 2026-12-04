@@ -130,6 +130,8 @@ Show the synthesis plan to the user before writing the full chapter if the topic
 
 Read the topic-book skill's chapter guidance (e.g., `~/.claude/skills/spark-book/SKILL.md`) for code standards and the element toolkit. There is no fixed chapter template — see "Chapter form" below.
 
+Write the prose following the `avoid-ai-tells` skill ("Book chapters and technical writing" section). The topic-book skill's structure and formatting rules win where they differ.
+
 ### Blending rules
 
 **Present the best explanation, not the first explanation.** If Source B explains a concept more clearly than Source A, use Source B's framing — even if the user read Source A first. The book chapter is not a reading log.

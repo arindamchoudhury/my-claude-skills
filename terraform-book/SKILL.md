@@ -358,6 +358,12 @@ A `>` blockquote anywhere in the chapter body is a defect — convert it before 
 6. **Least-privilege, short-lived credentials** (OIDC) over static keys.
 7. **Empty plan after a refactor** is the proof of a safe refactor (`moved`/`import`/`removed`).
 
+## Prose style (avoid-ai-tells)
+
+Write the chapter's prose following the `avoid-ai-tells` skill (`~/.claude/skills/avoid-ai-tells/SKILL.md`, especially "Book chapters and technical writing"). That means: no "In this chapter we'll delve into…" openers, no "powerful/robust/crucial" claims about the technology without showing what it does, no section endings that restate importance, and Summary takeaways a reader can act on or check. This skill's structure, callout, code, version and punctuation rules take precedence where the two differ. Before finishing, reread the chapter once for these tells. For a long chapter, `python ~/.claude/skills/avoid-ai-tells/scripts/scan_tells.py <chapter.md>` maps candidate phrases (it skips code blocks); judge each hit in context.
+
+---
+
 ## Anti-patterns to never write
 
 - Hand-editing `terraform.tfstate`.

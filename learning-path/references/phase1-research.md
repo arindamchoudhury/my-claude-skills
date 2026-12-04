@@ -218,6 +218,7 @@ The skill must include:
 5. **Current package versions** — verified in Step 5
 6. **Key patterns** — the 5–8 patterns every practitioner needs
 7. **Anti-patterns** — common mistakes to never write
+8. **Prose style** — a short section pointing chapter prose at the `avoid-ai-tells` skill (`~/.claude/skills/avoid-ai-tells/SKILL.md`, "Book chapters and technical writing"), with the book skill's own structure, callout, code and punctuation rules taking precedence. Copy the "Prose style (avoid-ai-tells)" section from `spark-book/SKILL.md`.
 
 The chapter arc maps directly from the taxonomy: one chapter per topic, chapters numbered sequentially across all four levels.
 

@@ -1,0 +1,31 @@
+{
+  "skill_name": "avoid-ai-tells",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the About page copy (about 200-250 words) for my bakery's website. Facts: it's called Rye & Thistle, in Portland OR on NE Alberta St. I'm Mara Ellison, opened it in 2019 after 8 years as a line cook. We're known for a 3-day sourdough and cardamom buns. We use flour from a mill in Washington (Cairnspring Mills). Open Wed-Sun 7am-2pm. We do a free bread class 2nd Sunday of each month. Keep it warm but please don't make it sound like ChatGPT wrote it.",
+      "expected_output": "Warm, specific About copy built from the given facts, without puffery, AI vocabulary, negative parallelisms, emoji or a restating conclusion.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "My nonprofit's newsletter editor wrote this blurb about our community garden and honestly it reads like ChatGPT. Can you rewrite it so it sounds like a person wrote it? Keep the facts. Save the rewrite as a markdown file.",
+      "expected_output": "Rewrite that keeps the facts (2014, former parking lot, 60+ raised beds, pollinator meadow, tool library, volunteers, funding/water challenges) and removes the tells without inventing new facts.",
+      "files": [
+        "inputs/ai_paragraph.md"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Draft a LinkedIn post for me: after 6 years at Acme Logistics (started as a data analyst, ended as analytics manager leading a team of 5, we built the route-optimization dashboard that cut fuel costs ~12%), I'm leaving to join a 20-person climate startup called Gridwise as their first head of data. Last day is Friday. I want to thank my manager Priya. Keep it under 180 words and not cringe.",
+      "expected_output": "A short, specific LinkedIn post without emoji bullets, rule-of-three flourishes, 'not just X but Y', 'thrilled to announce' puffery or a hashtag wall.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "We're shipping offline mode in our note-taking app Inkwell next Tuesday (v4.2). Notes, attachments up to 50MB, and search all work offline; edits sync when you reconnect; if two devices edit the same note, you see both versions side by side and pick. It's free on every plan. Can you write the announcement for our blog, around 250 words?",
+      "expected_output": "A specific, lively launch post with no AI puffery (game-changer, seamless, we're thrilled), no invented metrics or quotes, and a clear ending.",
+      "files": []
+    }
+  ]
+}
