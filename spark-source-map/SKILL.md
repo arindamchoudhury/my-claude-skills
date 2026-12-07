@@ -1,23 +1,12 @@
 ---
 name: spark-source-map
-description: >
-  Use when mining the Apache Spark source to drive the personal Spark book at
-  C:\opt\learn\spark\notes. Triggers on: "generate the config catalog", "refresh
-  the spark configs", "trace B7", "trace the joins topic", "sweep core", "sweep
-  sql/catalyst", "map the joins code paths", "what configs relate to <topic>",
-  "update the source coverage matrix", "regroup core", "add a group for X",
-  "what isn't covered by any group", "check the carving", "groups.yaml is
-  stale", "Spark 4.3 is out", "bump the source map to the new Spark", or any
-  request to build/refresh the source-derived config catalog, per-topic traces,
-  source sweeps, the group carving in groups.yaml, or the topic-coverage matrix
-  under docs/reference/spark-source-map/. Also fires when a Spark release lands
-  and the map must be re-verified against it, or on "refresh the anchors". Three
-  engines: a deterministic Python config parser (whole repo), a topic-first LLM
-  tracer (one learning-path topic at a time), and a source-first LLM sweeper that
-  discovers topics and features to learn from the code itself — independently of
-  the book and of the learning path, which it then extends. Plus checker-driven
-  maintenance of the hand-authored groups.yaml and mechanical re-resolution of
-  file:line anchors. Spark source is at C:\opt\learn\spark\repos\spark.
+description: >-
+  Use when mining the Apache Spark source (C:\opt\learn\spark\repos\spark) for the personal Spark
+  book at C:\opt\learn\spark\notes: build or refresh the config catalog, trace a learning-path
+  topic through the code ("trace B7", "map the joins code paths", "what configs relate to X"),
+  sweep a module for topics to learn ("sweep core"), maintain groups.yaml ("regroup core", "check
+  the carving"), update the coverage matrix or file:line anchors under
+  docs/reference/spark-source-map/, or re-verify the map when a new Spark release lands.
 ---
 
 # Spark Source Map — Skill

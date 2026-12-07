@@ -1,21 +1,14 @@
 ---
 name: learning-path
 effort: high
-description: >
-  Use when a user wants to learn any technical topic from scratch, continue learning one, or
-  maintain an existing learning path. Triggers on: "I want to learn X", "start a learning path for X",
-  "I finished module X of course Y", "I finished chapter X of book Y", "create a learning path for X",
-  "set up notes for learning X", "I'm studying X", "help me learn X", "I completed X",
-  "write a chapter on what I just learned", and also on maintenance asks like "review my learning path",
-  "update the learning path", "refresh the path", "is my learning path still current",
-  "check the path against the latest release/exam". ALSO fires after any note is taken (a reading note,
-  research note, or notebook note added under docs/sources/, or a new book chapter) — reconcile the
-  path against what the note revealed and fold in anything new. This skill researches the topic's book
-  and course landscape, creates a structured learning path, auto-generates a topic-specific book writing
-  skill, writes a technical book chapter by chapter as the user progresses, keeps the path in sync as new
-  notes land, and periodically re-verifies the path against current certifications, runtime/package
-  versions, and course catalogs. Works for any topic: LangChain, Databricks, Python, MLOps, Kubernetes,
-  system design, etc.
+description: >-
+  Use when the user wants to learn a technical topic or keep a learning path current: "I want to
+  learn X", "start a learning path for X", "I finished module/chapter X of Y", "write a chapter on
+  what I just learned", "review/update/refresh my learning path", or a check against the latest
+  release or exam. Also run it right after a reading, research or notebook note or a book chapter
+  lands in a <topic>/notes site, to fold anything new into the path. It researches books, courses
+  and certifications, writes the path, generates the topic's book skill, and writes chapters as
+  topics are finished.
 ---
 
 # Learning Path Skill

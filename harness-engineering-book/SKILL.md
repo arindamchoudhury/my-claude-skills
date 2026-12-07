@@ -1,18 +1,14 @@
 ---
 name: harness-engineering-book
 effort: high
-description: >
-  Use when writing, drafting, reviewing, or extending a chapter in the personal Harness Engineering
-  book at C:\opt\learn\harness-engineering\notes\docs\book\ (built around the Learn Harness Engineering
-  course and CMU 11-768). Triggers on: "write the harness chapter for X", "I finished harness topic
-  B2", "I finished LHE lecture 5", "I finished project P03", "I finished CMU 11-768 assignment 1",
-  "I just learned about agent loops / AGENTS.md / compaction / hooks / agent skills / sandboxing /
-  feature lists / session handoffs / loop engineering / graph engineering / harness ablation /
-  Meta-Harness", "add a harness chapter on X", "write the harness engineering book chapter for evals",
-  any reference to a learning-path topic code (B1–B7, I1–I12, A1–A13, E1–E6) in the harness
-  engineering project, or harness learning meant for the book ("explain compaction for the harness
-  book"). Topic codes overlap with other book skills: use this one only when the harness project or
-  its topics are clear.
+description: >-
+  Use when writing, reviewing or extending a chapter of the personal Harness Engineering book at
+  C:\opt\learn\harness-engineering\notes\docs\book\ (Learn Harness Engineering course, CMU
+  11-768): "write the harness chapter for X", "I finished harness topic B2 / LHE lecture 5 /
+  project P03 / CMU 11-768 assignment 1", harness concepts learned for the book (agent loops,
+  AGENTS.md, compaction, hooks, sandboxing, session handoffs, Meta-Harness), or topic codes B1-B7,
+  I1-I12, A1-A13, E1-E6 when the harness project is clear, since other book skills share those
+  codes.
 ---
 
 # Harness Engineering Book: Chapter Writing

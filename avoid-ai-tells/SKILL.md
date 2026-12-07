@@ -1,6 +1,12 @@
 ---
 name: avoid-ai-tells
-description: Write or rewrite prose so it doesn't read as AI-generated, using the tells catalogued on Wikipedia's "Signs of AI writing" page (puffed-up significance, trailing -ing analyses, "AI vocabulary" like pivotal/underscore/tapestry, "serves as" instead of "is", "not just X but Y", rule of three, vague attributions, hedging disclaimers, chatbot pleasantries, bold/emoji/title-case habits, em-dash overuse). Use it for any writing meant to be read by people, such as blog or LinkedIn posts, bios, About pages, cover letters, emails, essays, reports, docs, release notes, Wikipedia drafts, and chapters of the user's study books (spark-book, postgres-book and the other topic-book skills, book-gap-filler, notebook-notes), alongside the book skill. Use it especially when the user says "make it sound human", "less like ChatGPT", "de-AI this", "humanize", "too generic", "remove the fluff", or pastes text to tighten. Also use it when self-editing long-form prose Claude drafts, even if AI isn't mentioned.
+description: >-
+  Write or rewrite prose so it doesn't read as AI-generated, using Wikipedia's "Signs of AI
+  writing" catalogue (inflated significance, AI vocabulary, "serves as" for "is", "not just X but
+  Y", rule of three, vague attributions, chatbot pleasantries, em-dash overuse). Use it for
+  writing meant for people (posts, bios, emails, reports, docs, release notes) and alongside the
+  study-book skills for chapters; when the user says "make it sound human", "de-AI this", "too
+  generic" or "remove the fluff"; and when self-editing long prose Claude drafts.
 ---
 
 # Avoid AI tells
