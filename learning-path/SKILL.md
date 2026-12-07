@@ -1,5 +1,6 @@
 ---
 name: learning-path
+effort: high
 description: >
   Use when a user wants to learn any technical topic from scratch, continue learning one, or
   maintain an existing learning path. Triggers on: "I want to learn X", "start a learning path for X",

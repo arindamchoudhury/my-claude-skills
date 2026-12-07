@@ -205,7 +205,7 @@ All custom sidebar CSS is scoped to `body.is-maximized` so it never fights Mater
 Create `C:\Users\arind\.claude\skills\<topic>-book\SKILL.md`.
 
 The skill must include:
-1. **YAML frontmatter** — name: `<topic>-book`, plus a *trigger description* that actually fires. The
+1. **YAML frontmatter** — name: `<topic>-book`, `effort: high` (chapter writing runs above the session's default effort), plus a *trigger description* that actually fires. The
    description is the only thing that decides whether this skill activates, so make it concrete and a
    little pushy: name the chapter-writing action ("write/draft/review a chapter in the personal
    `<Topic>` book"), enumerate the topic codes from the arc (e.g. "B1–B7, I1–I8, A1–A7, E1–E9"), and

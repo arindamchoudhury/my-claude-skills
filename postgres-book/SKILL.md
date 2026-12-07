@@ -1,5 +1,6 @@
 ---
 name: postgres-book
+effort: high
 description: >
   Use when writing, drafting, reviewing, or extending a chapter in the personal Database Systems /
   PostgreSQL book at C:\opt\learn\postgres\notes\docs\book\. Triggers on: "write the chapter for X",

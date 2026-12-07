@@ -1,6 +1,8 @@
 ---
 name: databricks-book
-description: Use when writing a chapter in the personal Databricks Data Engineering book at C:\opt\learn\databricks\notes\docs\book\. Triggers on: "write the chapter for X", "I finished topic B3", "I just learned about Delta Lake", "add a chapter on DLT", "write the databricks book chapter for streaming", any reference to a learning-path topic code (B1–B7, I1–I8, A1–A7, E1–E6), or any request to add, draft, review, or extend a chapter in the Databricks personal book.
+effort: high
+description: >-
+  Use when writing a chapter in the personal Databricks Data Engineering book at C:\opt\learn\databricks\notes\docs\book\. Triggers on: "write the chapter for X", "I finished topic B3", "I just learned about Delta Lake", "add a chapter on DLT", "write the databricks book chapter for streaming", any reference to a learning-path topic code (B1–B7, I1–I8, A1–A7, E1–E6), or any request to add, draft, review, or extend a chapter in the Databricks personal book.
 ---
 
 # Databricks Book Skill

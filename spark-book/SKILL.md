@@ -1,5 +1,6 @@
 ---
 name: spark-book
+effort: high
 description: >
   Use when writing a chapter in the personal Apache Spark / PySpark book at
   C:\opt\learn\spark\notes\docs\spark-book\. Triggers on: "write the chapter for X",

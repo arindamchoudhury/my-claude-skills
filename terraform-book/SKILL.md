@@ -1,5 +1,6 @@
 ---
 name: terraform-book
+effort: high
 description: >
   Use when writing, drafting, reviewing, or extending a chapter in the personal Terraform
   Data/Infrastructure book at C:\opt\learn\terraform\notes\docs\book\. Triggers on: "write the

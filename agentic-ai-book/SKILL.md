@@ -1,5 +1,6 @@
 ---
 name: agentic-ai-book
+effort: high
 description: >
   Use when writing, drafting, reviewing, or extending a chapter in the personal Agentic AI book at
   C:\opt\learn\agentic-ai\notes\docs\book\ (built around Stanford CS329Z Engineering AI Agents,

@@ -1,5 +1,6 @@
 ---
 name: mlsys-book
+effort: high
 description: >
   Use when writing, drafting, reviewing, or extending a chapter in the personal ML Systems book at
   C:\opt\learn\machinelearning\notes\docs\book\ (TinyTorch + MLSysBook Vol I/II + Harvard CS249r

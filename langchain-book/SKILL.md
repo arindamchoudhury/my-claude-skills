@@ -1,5 +1,6 @@
 ---
 name: langchain-book
+effort: high
 description: >
   Use when writing, planning, or structuring a technical book about LangChain, LangGraph, AI agents,
   or LLM application development in Python. Triggers on: "write a chapter on", "plan a book about
